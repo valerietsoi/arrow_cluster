@@ -14,7 +14,7 @@
     },
     "bootmagic": {
         "enabled": true,
-        "matrix": [0, 0]
+        "matrix": [0, 1]
     },
     "matrix_pins": {
         "cols": ["GP7", "GP0", "GP15"],
