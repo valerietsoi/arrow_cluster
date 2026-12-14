@@ -62,6 +62,11 @@ Flash firmware onto the rp2040-zero. To do this, hold the BOOT button whilst plu
 <br>
 <br>
 
+Step 7. 
+
+Place the pcb onto the bottom case by aligning the usb-c port of the rp2040-zero to the cut out of the bottom case. Fasten the top case onto the bottom case by using the six M2 screws. Now add the switches and keycaps and the macropad should be ready to go!
+<br>
+<br>
 
 
 Photos to be updated...
