@@ -47,10 +47,17 @@ Solder the header pinned rp2040-zero onto the pcb, making sure the 5V pin and GP
 <br>
 
 Step 5. 
+
 Once the rp2040-zero is soldered onto the pcb, header pins on the other side of the pcb should be trimmed with flush cutters (or any other suitable tool) so that the microcontroller and pcb will fit into the case of the keypad.
+<br>
 
 Step 6. 
-Flash firmware onto the rp2040-zero. To do this, hold the BOOT button whilst plugging it into a computer. Release the BOOT button once the microcontroller is connected to the computer. A new device should now appear on the computer. Drag the provided .uf2 file (under firmware) into the rp2040. The device should now disappear from the file explorer. Go to https://vial.rocks/ to ensure the keypad is now appearing as a keyboard device.
 
+Flash firmware onto the rp2040-zero. To do this, hold the BOOT button whilst plugging it into a computer. Release the BOOT button once the microcontroller is connected to the computer. A new device should now appear on the computer. Drag the provided .uf2 file (under firmware) into the rp2040. The device should now disappear from the file explorer. Go to https://vial.rocks/ to ensure the keypad is now appearing as a keyboard device.
+<br>
+
+
+
+Photos to be updated...
 
 
