@@ -55,18 +55,29 @@ Set up the rp2040-zero. There should be two longer sets of header pins for the t
 | --- | --- |
 | <img src="images/IMG_9753 copy.jpg" alt="drawing" width="300"/> | <img src="images/IMG_9763 copy.jpg" alt="drawing" width="300"/> | 
 | <img src="images/IMG_9777 copy.jpg" alt="drawing" width="300"/> | <img src="images/IMG_9786 copy.jpg" alt="drawing" width="300"/> | 
+
 <br>
 <br>
 
 Step 4.
 
 Solder the header pinned rp2040-zero onto the pcb, making sure the 5V pin and GP0 pin aligns to the top edge of the pcb. To do this, you will need to remove the pcb from the pcb-switch-top case assembly that was made earlier, since the header pins will not fit the gap between the pcb and top case by default.
+
+| | |
+| --- | --- |
+| <img src="images/IMG_9793 copy.jpg" alt="drawing" width="300"/> | <img src="images/IMG_9798 copy.jpg" alt="drawing" width="300"/> | 
+
 <br>
 <br>
 
 Step 5. 
 
 Once the rp2040-zero is soldered onto the pcb, header pins on the other side of the pcb should be trimmed with flush cutters (or any other suitable tool) so that the microcontroller and pcb will fit into the case of the keypad.
+
+| | |
+| --- | --- |
+| <img src="images/IMG_9807 copy.jpg" alt="drawing" width="300"/> | <img src="images/IMG_9806 copy.jpg" alt="drawing" width="300"/> | 
+
 <br>
 <br>
 
