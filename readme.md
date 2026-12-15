@@ -7,7 +7,8 @@ extremely good for navigating spectra or arrowkeyless keyboards
 ## pics
 | | |
 | --- | --- |
-| <img src="images/IMG_2963.png" alt="drawing" width="380"/>  | <img src="images/more.png" alt="drawing" width="400"/> | 
+| <img src="images/_DSC5131.JPG" alt="drawing" width="380"/>  | <img src="images/_DSC5118.JPG" alt="drawing" width="380"/>|
+| <img src="images/_DSC5119.JPG" alt="drawing" width="380"/>  | <img src="images/more.png" alt="drawing" width="380"/> | 
 
 
 ## bom
@@ -90,10 +91,13 @@ Flash firmware onto the rp2040-zero. To do this, hold the BOOT button whilst plu
 Step 7. 
 
 Place the pcb onto the bottom case by aligning the usb-c port of the rp2040-zero to the cut out of the bottom case. Fasten the top case onto the bottom case by using the six M2 screws. Now add the switches and keycaps and the macropad should be ready to go!
+
+| | |
+| --- | --- |
+| <img src="images/IMG_9832 copy.jpg" alt="drawing" width="300"/> | <img src="images/IMG_9836 copy.jpg" alt="drawing" width="300"/> | 
+
 <br>
 <br>
 
-
-Photos to be updated...
 
 
