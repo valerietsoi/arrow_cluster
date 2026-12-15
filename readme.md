@@ -29,18 +29,32 @@ extremely good for navigating spectra or arrowkeyless keyboards
 Step 1.
 
 Solder all four diodes in place. Bear in mind one of them face the opposite direction (second from the left).
+
+<img src="images/IMG_9704 copy.jpg" alt="drawing" width="300"/>
+
 <br>
 <br>
 
 Step 2.
 
 Solder the Millmax sockets onto the pcb. To ensure the Millmax sockets are properly aligned for the keypad, insert the MX switches onto the top case. Then attach the Millmax sockets onto the pins of the MX switches. With the MX switch pins facing up, place the pcb through all the Millmax sockets/switch pins, then solder the Millmax sockets in place. 
+
+| | |
+| --- | --- |
+| <img src="images/IMG_9726.JPG" alt="drawing" width="300"/> | <img src="images/IMG_9736.JPG" alt="drawing" width="300"/> | 
+|<img src="images/IMG_9742 copy.jpg" alt="drawing" width="300"/>|<img src="images/IMG_9749 copy2.jpg" alt="drawing" width="300"/>|
+
 <br>
 <br>
 
 Step 3. 
 
-Set up the rp2040-zero. There should be two longer sets of header pins for the two long edges of the rp2040 board (9 pins). Remove one pin header from the pin headers, so that now there is two sets of pin header containing 8 pins. You may safely discard the short set of header pin (the one with 5 pins). Solder the pin headers to the left and right edges of the rp2040-zero, ignoring the horizontal row (pins 8-14). Make sure pins 5V to GP15 and FP0 to GP7 is what you are soldering the header pins onto.
+Set up the rp2040-zero. There should be two longer sets of header pins for the two long edges of the rp2040 board (9 pins). Remove one pin header from the pin headers, so that now there is two sets of pin header containing 8 pins. You may safely discard the short set of header pin (the one with 5 pins). Solder the pin headers to the left and right edges of the rp2040-zero, ignoring the horizontal row (pins 8-14). Make sure pins 5V to GP15 and GP0 to GP7 is what you are soldering the header pins onto.
+
+| | |
+| --- | --- |
+| <img src="images/IMG_9753 copy.jpg" alt="drawing" width="300"/> | <img src="images/IMG_9763 copy.jpg" alt="drawing" width="300"/> | 
+| <img src="images/IMG_9777 copy.jpg" alt="drawing" width="300"/> | <img src="images/IMG_9786 copy.jpg" alt="drawing" width="300"/> | 
 <br>
 <br>
 
